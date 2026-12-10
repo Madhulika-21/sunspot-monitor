@@ -1,0 +1,6 @@
+requests
+numpy
+opencv-python-headless
+pymongo[srv]
+certifi
+python-dotenv

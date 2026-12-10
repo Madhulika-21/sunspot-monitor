@@ -3,3 +3,6 @@ data/sample_sheet.png
 data/silso/sample_sheet.png
 __pycache__/
 .env
+data/labels/masks/
+data/test_set/images/
+data/labels/roboflow/

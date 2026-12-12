@@ -1,5 +1,6 @@
 requests
 numpy
+pandas
 opencv-python-headless
 pymongo[srv]
 certifi

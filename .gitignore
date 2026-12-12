@@ -6,3 +6,5 @@ __pycache__/
 data/labels/masks/
 data/test_set/images/
 data/labels/roboflow/
+data/yolo_dataset/
+data/sunspot_dataset.zip

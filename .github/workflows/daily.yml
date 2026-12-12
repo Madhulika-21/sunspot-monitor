@@ -1,7 +1,7 @@
 name: daily-sunspot
 on:
   schedule:
-    - cron: "30 1 * * *"        # 01:30 UTC = 07:00 IST
+        - cron: "30 13 * * *"        # 13:30 UTC = 7:00 PM IST       # 01:30 UTC = 07:00 IST
   workflow_dispatch: {}          # gives you a Run button for testing
 jobs:
   run:
